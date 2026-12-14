@@ -1,0 +1,61 @@
+{
+  "id": "tovahub",
+  "name": "TovaHub",
+  "url": "https://tovahub.com/",
+  "description": "Self-managed Linux VPS hosting. Fund a team USD balance with USDC or USDT on a supported network, then request a quote and buy from that balance. x402 is available for funding the balance, not for paying a VPS order directly.",
+  "category": "hosting-domains",
+  "rails": [
+    {
+      "rail": "usdc",
+      "chain": "ethereum",
+      "health": "unknown"
+    },
+    {
+      "rail": "usdt",
+      "chain": "ethereum",
+      "health": "unknown"
+    },
+    {
+      "rail": "usdc",
+      "chain": "solana",
+      "health": "unknown"
+    },
+    {
+      "rail": "usdt",
+      "chain": "solana",
+      "health": "unknown"
+    },
+    {
+      "rail": "usdc",
+      "chain": "arbitrum",
+      "health": "unknown"
+    },
+    {
+      "rail": "usdt",
+      "chain": "arbitrum",
+      "health": "unknown"
+    },
+    {
+      "rail": "usdc",
+      "chain": "base",
+      "health": "unknown"
+    }
+  ],
+  "op_trust_tier": 1,
+  "agent_callable_tier": "full-api",
+  "agent_endpoints": {
+    "mcp_server": "https://tovahub.com/mcp",
+    "rest_api": "https://tovahub.com/api/v1",
+    "api_docs": "https://tovahub.com/docs/api/",
+    "auth_note": "Public catalog and deposit options need no token. For orders, create a token in Dashboard under API / MCP and send it as a Bearer token with the required team permissions."
+  },
+  "payment_protocols": [
+    "x402"
+  ],
+  "accepts_usdc": true,
+  "accepts_x402": true,
+  "pricing_model": "per-product",
+  "source": "self-registered",
+  "source_attribution": "TovaHub, self-submitted. Checked 2026-12-14 UTC. Network pairs https://tovahub.com/api/v1/deposits | x402 deposits https://tovahub.com/docs/api/deposit_usd/ | balance orders https://tovahub.com/docs/api/buy_vps_quote/",
+  "terms_url": "https://tovahub.com/terms/"
+}
